@@ -1,4 +1,3 @@
-
 Cookign crea un token encriptado con ayuda de la [API de protección de datos](https://docs.microsoft.com/en-us/aspnet/core/security/data-protection/introduction) de .NET .
 > 
 ## El Token
