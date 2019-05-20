@@ -1,8 +1,8 @@
 # Cookign wiki!
 
-Cookign es una nueva librería que se encarga de manejar la identificación y autorización de sitios webs.
+Cookign es una nueva librería que se encarga de manejar la identificación y autorización de usuarios en sitios webs.
 ### Ventajas
-* No usa sesiones.
+* No almacena sesiones en el servidor
 * No es JSON en base64
 
 ### Más Ventajas
