@@ -1,6 +1,8 @@
+
+## El Token De Seguridad
+
 Cookign crea un token encriptado con ayuda de la [API de protección de datos](https://docs.microsoft.com/en-us/aspnet/core/security/data-protection/introduction) de .NET .
 > 
-## El Token De Seguridad
 El token contiene  la información de los privilegios o claims, datos a validar como el proveedor de identidad que emitió (issuer), la audiencia, la IP publica del cliente y la llave secreta que se utilizara para la encriptación.
 > Al estar todo encriptado, no puede ser leído por el cliente.
 
