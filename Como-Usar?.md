@@ -2,7 +2,7 @@
 
 Se puede instalar la librería desde el Package Manager 
 
-`PM> Install-Package Mercado-Pago-Net-Core -Version 1.0.10`
+`PM> Install-Package Cookign -Version 1.0.0`
 
 # Implementación
 
